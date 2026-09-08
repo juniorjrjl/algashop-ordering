@@ -1,7 +1,7 @@
 [versions]
 assertj = "3.27.7"
 commons-validator = "1.10.1"
-datafaker = "2.5.4"
+datafaker = "2.7.0"
 # flyway = "12.3.0"
 java-uuid = "5.2.0"
 hypersistence-tsid = "2.1.4"

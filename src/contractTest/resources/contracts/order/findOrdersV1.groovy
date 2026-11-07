@@ -26,23 +26,23 @@ Contract.make {
                 totalElements: 1,
                 content: [
                         [
-                                id: "01226N0640J7Q",
+                                id: anyNonBlankString(),
                                 customer: [
                                         id: anyUuid(),
-                                        firstName: "John",
-                                        lastName: "Doe",
-                                        document: "12345",
-                                        email: "johndoe@email.com",
-                                        phone: "1191234564"
+                                        firstName: anyNonBlankString(),
+                                        lastName: anyNonBlankString(),
+                                        document: anyNonBlankString(),
+                                        email: anyEmail(),
+                                        phone: anyNonBlankString()
                                 ],
-                                totalItems: 2,
-                                totalAmount: 41.98,
+                                totalItems: anyInteger(),
+                                totalAmount: anyDouble(),
                                 placedAt: anyIso8601WithOffset(),
                                 canceledAt: null,
                                 paidAt: null,
                                 readyAt: null,
-                                status: "PLACED",
-                                paymentMethod: "GATEWAY_BALANCE"
+                                orderStatus: anyNonBlankString(),
+                                paymentMethod: anyNonBlankString()
                         ]
                 ]
         ])

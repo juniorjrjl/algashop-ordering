@@ -1,19 +1,19 @@
 [versions]
 assertj = "3.27.7"
-commons-validator = "1.10.1"
+commons-validator = "1.11.0"
 datafaker = "2.7.0"
 # flyway = "12.3.0"
 java-uuid = "5.2.0"
 hypersistence-tsid = "2.1.4"
 lombok-mapstruct = "0.2.0"
 mapstruct = "1.6.3"
-postgresql = "42.7.11"
-rest-assured = "6.0.0"
-springBoot = "4.1.0"
+postgresql = "42.7.14"
+rest-assured = "6.3.0"
+springBoot = "4.1.2"
 springCloud = "2025.1.2"
 springCloudContract = "5.0.3"
 springDependencyManagement = "1.1.7"
-wiremock-spring = "4.2.1"
+wiremock-spring = "4.4.3"
 
 [plugins]
 spring-boot = { id = "org.springframework.boot", version.ref = "springBoot" }

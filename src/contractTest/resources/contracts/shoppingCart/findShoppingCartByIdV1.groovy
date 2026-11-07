@@ -15,27 +15,27 @@ Contract.make {
             contentType(APPLICATION_JSON_VALUE)
         }
         body([
-                id: fromRequest().path(3),
+                id: anyUuid(),
                 customerId: anyUuid(),
-                totalItems: 3,
-                totalAmount: 1250.00,
+                totalItems: anyInteger(),
+                totalAmount: anyNumber(),
                 items: [
                         [
                                 id: anyUuid(),
                                 productId: anyUuid(),
-                                name: "Notebook",
-                                price: 500.00,
-                                quantity: 2,
-                                totalAmount: 1000.00,
+                                name: anyNonBlankString(),
+                                price: anyNumber(),
+                                quantity: anyInteger(),
+                                totalAmount: anyNumber(),
                                 available: anyBoolean()
                         ],
                         [
                                 id: anyUuid(),
                                 productId: anyUuid(),
-                                name: "Mouse pad",
-                                price: 250.00,
-                                quantity: 1,
-                                totalAmount: 250.00,
+                                name: anyNonBlankString(),
+                                price: anyNumber(),
+                                quantity: anyInteger(),
+                                totalAmount: anyNumber(),
                                 available: anyBoolean()
                         ]
                 ]

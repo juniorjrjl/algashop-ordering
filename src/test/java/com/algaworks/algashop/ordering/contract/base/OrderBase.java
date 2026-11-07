@@ -52,6 +52,7 @@ public class OrderBase {
         RestAssuredMockMvc.enableLoggingOfRequestAndResponseIfValidationFails();
         findByIdMock();
         createOrder();
+        filter();
     }
 
     private void createOrder() {
@@ -76,7 +77,11 @@ public class OrderBase {
     private void filter(){
         when(queryService.filter(any(OrderFilter.class)))
                 .thenReturn(new PageImpl<>(
-                        List.of(OrderSummaryOutputDataBuilder.builder().build())
+                        List.of(OrderSummaryOutputDataBuilder.builder()
+                                .withCanceledAt(() -> null)
+                                .withPaidAt(() -> null)
+                                .withReadyAt(() -> null)
+                                .build())
                 ));
     }
 

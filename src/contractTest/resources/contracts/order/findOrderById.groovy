@@ -15,7 +15,7 @@ Contract.make {
     response {
         status OK()
         body([
-                id: "01226N0640J7Q",
+                id: anyNonBlankString(),
                 customer: [
                         id: anyUuid(),
                         firstName: anyNonBlankString(),

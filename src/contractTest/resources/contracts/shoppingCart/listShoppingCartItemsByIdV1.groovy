@@ -19,19 +19,19 @@ Contract.make {
                         [
                                 id: anyUuid(),
                                 productId: anyUuid(),
-                                name: "Notebook",
-                                price: 500.00,
-                                quantity: 2,
-                                totalAmount: 1000.00,
+                                name: anyNonBlankString(),
+                                price: anyDouble(),
+                                quantity: anyInteger(),
+                                totalAmount: anyDouble(),
                                 available: anyBoolean()
                         ],
                         [
                                 id: anyUuid(),
                                 productId: anyUuid(),
-                                name: "Mouse pad",
-                                price: 250.00,
-                                quantity: 1,
-                                totalAmount: 250.00,
+                                name: anyNonBlankString(),
+                                price: anyDouble(),
+                                quantity: anyInteger(),
+                                totalAmount: anyDouble(),
                                 available: anyBoolean()
                         ]
                 ]

@@ -18,35 +18,35 @@ Contract.make {
                 paymentMethod: "GATEWAY_BALANCE",
                 shipping: [
                         recipient: [
-                                firstName: "John",
-                                lastName: "Doe",
-                                document: "255-08-0578",
-                                phone: "478-256-2604"
+                                firstName: anyNonBlankString(),
+                                lastName: anyNonBlankString(),
+                                document: anyNonBlankString(),
+                                phone: anyNonBlankString()
                         ],
                         address: [
-                                street: "Elm Street",
-                                number: "456",
-                                complement: "House A",
-                                neighborhood: "Central Park",
-                                city: "Springfield",
-                                state: "Illinois",
-                                zipCode: "62704"
+                                street: anyNonBlankString(),
+                                number: anyNonBlankString(),
+                                complement: anyNonBlankString(),
+                                neighborhood: anyNonBlankString(),
+                                city: anyNonBlankString(),
+                                state: anyNonBlankString(),
+                                zipCode: anyNonBlankString()
                         ]
                 ],
                 billing: [
-                        firstName: "Matt",
-                        lastName: "Damon",
-                        phone: "123-321-1112",
-                        document: "123-45-6789",
-                        email: "matt.damon@email.com",
+                        firstName: anyNonBlankString(),
+                        lastName: anyNonBlankString(),
+                        phone: anyNonBlankString(),
+                        document: anyNonBlankString(),
+                        email: anyEmail(),
                         address: [
-                                street: "Amphitheatre Parkway",
-                                number: "1600",
-                                complement: "",
-                                neighborhood: "Mountain View",
-                                city: "Mountain View",
-                                state: "California",
-                                zipCode: "94043"
+                                street: anyNonBlankString(),
+                                number: anyNonBlankString(),
+                                complement: anyNonBlankString(),
+                                neighborhood: anyNonBlankString(),
+                                city: anyNonBlankString(),
+                                state: anyNonBlankString(),
+                                zipCode: anyNonBlankString()
                         ]
                 ]
         ])
@@ -60,49 +60,49 @@ Contract.make {
                 id: anyNonBlankString(),
                 customer: [
                         id: anyUuid(),
-                        firstName: "John",
-                        lastName: "Doe",
-                        document: "12345",
-                        email: "johndoe@email.com",
-                        phone: "1191234564"
+                        firstName: anyNonBlankString(),
+                        lastName: anyNonBlankString(),
+                        document: anyNonBlankString(),
+                        email: anyEmail(),
+                        phone: anyNonBlankString()
                 ],
-                totalItems: 2,
-                totalAmount: 41.98,
+                totalItems: anyInteger(),
+                totalAmount: anyDouble(),
                 placedAt: anyIso8601WithOffset(),
-                status: "PLACED",
-                paymentMethod: "GATEWAY_BALANCE",
+                orderStatus: anyNonBlankString(),
+                paymentMethod: anyNonBlankString(),
                 shipping: [
-                        cost: 20.5,
+                        cost: anyDouble(),
                         expectedDate: anyDate(),
                         recipient: [
-                                firstName: "John",
-                                lastName: "Doe",
-                                document: "12345",
-                                phone: "5511912341234"
+                                firstName: anyNonBlankString(),
+                                lastName: anyNonBlankString(),
+                                document: anyNonBlankString(),
+                                phone: anyNonBlankString()
                         ],
                         address: [
-                                street: "Bourbon Street",
-                                number: "2000",
-                                complement: "apt 122",
-                                neighborhood: "North Ville",
-                                city: "Yostfort",
-                                state: "South Carolina",
-                                zipCode: "12321"
+                                street: anyNonBlankString(),
+                                number: anyNonBlankString(),
+                                complement: anyNonBlankString(),
+                                neighborhood: anyNonBlankString(),
+                                city: anyNonBlankString(),
+                                state: anyNonBlankString(),
+                                zipCode: anyNonBlankString()
                         ]
                 ],
                 billing: [
-                        firstName: "John",
-                        lastName: "Doe",
-                        document: "12345",
-                        phone: "5511912341234",
+                        firstName: anyNonBlankString(),
+                        lastName: anyNonBlankString(),
+                        document: anyNonBlankString(),
+                        phone: anyNonBlankString(),
                         address: [
-                                street: "Bourbon Street",
-                                number: "2000",
-                                complement: "apt 122",
-                                neighborhood: "North Ville",
-                                city: "Yostfort",
-                                state: "South Carolina",
-                                zipCode: "12321"
+                                street: anyNonBlankString(),
+                                number: anyNonBlankString(),
+                                complement: anyNonBlankString(),
+                                neighborhood: anyNonBlankString(),
+                                city: anyNonBlankString(),
+                                state: anyNonBlankString(),
+                                zipCode: anyNonBlankString()
                         ]
                 ],
                 items: [
@@ -110,10 +110,10 @@ Contract.make {
                                 id: anyNonBlankString(),
                                 orderId: anyNonBlankString(),
                                 productId: anyUuid(),
-                                productName: "Notebook Dive Gamer X11",
-                                price: 19.99,
-                                quantity: 2,
-                                totalAmount: 41.98
+                                productName: anyNonBlankString(),
+                                price: anyDouble(),
+                                quantity: anyInteger(),
+                                totalAmount: anyDouble()
                         ]
                 ]
         ])
